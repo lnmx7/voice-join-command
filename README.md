@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/voice-join-command)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Slash Commands` `Voice` `@discordjs/voice` `Join` `Leave` `Bot` `Code`
+`Discord` `discord.js` `Slash Commands` `Voice` `@discordjs/voice` `Join` `Leave` `Bot` `Code`
 
 ## 🚀 Setup
 1. Install the packages with the {{Install packages command}}
