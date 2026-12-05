@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/voice-join-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Voice` `@discordjs/voice` `Join` `Leave` `Bot` `Code`
 
 ## 🚀 Setup
