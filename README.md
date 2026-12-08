@@ -2,7 +2,7 @@
 
 > A /voice join slash command that makes the bot join the voice channel you are in, or one you choose, and /voice leave to make it leave. Includes permission checks, waits until the connection is ready, reconnects automatically if it drops, and self-deafens to save resources.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/voice-join-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/voice-join-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Voice` `@discordjs/voice` `Join` `Leave` `Bot` `Code`
@@ -37,6 +37,6 @@ See [`voice.js`](voice.js).
 أمر سلاش /voice join يدخل البوت الروم الصوتي الذي أنت فيه أو روم تحدده، و/voice leave يخرجه. فيه فحص صلاحيات البوت، وانتظار جاهزية الاتصال، وإعادة الاتصال تلقائياً إذا انقطع، مع كتم السماع (selfDeaf) لتخفيف الاستهلاك.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/voice-join-command/releases)
